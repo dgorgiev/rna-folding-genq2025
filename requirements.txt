@@ -1,0 +1,9 @@
+#
+# Add here any additional Python packages required by your algorithm
+# In the IDE, you can install them manually via pip.
+# In the platform, they will be installed automatically from this file.
+#
+
+ViennaRNA
+Qiskit
+NumPy
